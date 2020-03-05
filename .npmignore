@@ -3,7 +3,7 @@
 /.gitignore
 /.npmignore
 /.prettierrc.js
-/changelog.config.js
-/index.ts
-/tsconfig.json
-/renovate.json
+changelog.config.js
+index.ts
+tsconfig.json
+renovate.json
