@@ -1,5 +1,5 @@
 /*!
- * Nestjs Sequelize Seeder v1.0.0 (https://github.com/yonycalsin/nestjs-sequelize-seeder)
+ * Nestjs Sequelize Seeder v1.0.1 (https://github.com/yonycalsin/nestjs-sequelize-seeder)
  * Copyright 2020 The Nestjs Sequelize Seeder Authors
  * Copyright 2020 Yony.
  * Licensed under MIT (https://github.com/yonycalsin/nestjs-sequelize-seeder/blob/master/LICENSE)
