@@ -1,0 +1,8 @@
+.vscode
+lib
+.gitignore
+.npmignore
+.prettierrc.js
+changelog.config.js
+index.ts
+tsconfig.json
