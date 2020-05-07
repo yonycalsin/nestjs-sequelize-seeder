@@ -3,10 +3,17 @@ import { seeder_token } from './seed.constants';
 import { __rest } from 'tslib';
 import { SeederOptions } from '.';
 
+/**
+ * Default options for decorators
+ */
 const defaultOptions = {
    unique: [],
 };
 
+/**
+ * @author Yony <.>
+ * @param options SeederOptions
+ */
 export function Seeder(options?: SeederOptions) {
    options = Merge(defaultOptions, options, {
       modelName: options.model.name,
