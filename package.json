@@ -14,7 +14,7 @@
       "prebuild": "rimraf dist"
    },
    "devDependencies": {
-      "prettier": "1.19.1",
+      "prettier": "2.0.5",
       "rimraf": "3.0.2"
    },
    "dependencies": {
