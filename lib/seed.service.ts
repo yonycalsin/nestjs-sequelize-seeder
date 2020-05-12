@@ -46,19 +46,19 @@ export class SeederService {
          return;
       }
 
-      /**
-       * @description Execute this if property `runOnlyIfTableIsEmpty` is true
-       */
-      if (this.options.runOnlyIfTableIsEmpty) {
-         if (await this.verifyIfTableIsEmpty()) return;
-      }
-
       // Setting all objects
       this.con = connection;
       this.model = this.con.models[seedData.modelName];
 
       if (!this.model) {
          return this.log.error(`${seedData.modelName} not Found !`);
+      }
+
+      /**
+       * @description Execute this if property `runOnlyIfTableIsEmpty` is true
+       */
+      if (this.options.runOnlyIfTableIsEmpty) {
+         if (await this.verifyIfTableIsEmpty()) return;
       }
 
       // Installing functions individually !
