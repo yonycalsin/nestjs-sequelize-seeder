@@ -13,17 +13,22 @@ export interface SeederModuleOptions {
    disabled?: boolean;
    runOnlyIfTableIsEmpty?: boolean;
    connection?: string;
+   enableAutoId?: boolean;
+   autoIdFieldName?: string;
+   disableEveryOne?: boolean;
+   foreignTimeout?: number;
 }
 
 // For decorators
 export interface OnSeederInit<T = More> {
    run(options: SeederModuleOptions): (T | More)[];
-   everyone?(item: More | T): More | T;
+   everyone?(item: More | T, index: number): More | T;
 }
 
 export interface SeederOptions extends Omit<SeederModuleOptions, 'isGlobal'> {
-   model: typeof Model;
-   unique: string | string[];
+   model: typeof Model | string;
+   unique?: string | string[];
+   containsForeignKeys?: boolean;
 }
 
 // Default data
@@ -33,6 +38,10 @@ export const defaultOptions: SeederModuleOptions = {
    disabled: false,
    runOnlyIfTableIsEmpty: false,
    connection: DEFAULT_CONNECTION_NAME,
+   enableAutoId: true,
+   autoIdFieldName: 'id',
+   disableEveryOne: false,
+   foreignTimeout: 2000,
 };
 
 export * from './seed.module';
