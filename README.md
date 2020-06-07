@@ -1,5 +1,13 @@
 <p align="center">
+  <a href="https://github.com/yonicalsin/nestjs-sequelize-seeder" target="blank"><img src="https://i.ibb.co/R3M1w4n/nestjs-svg-1.png" width="120" alt="Nestjs Sequelize Seeder Logo" /></a>
+</p>
+
+<p align="center">
 🌾 A simple extension library for nestjs sequelize to perform seeding.
+</p>
+<p align="center" style="max-width: 450px; margin: auto;">
+   <a href="https://twitter.com/yonicalsin" target="_blank">
+   <img src="https://img.shields.io/twitter/follow/yonicalsin.svg?style=social&label=Follow"></a>
 </p>
 
 ## 🌐 Description
