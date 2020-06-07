@@ -18,6 +18,7 @@
       "rimraf": "3.0.2"
    },
    "dependencies": {
+      "format-fast": "^1.0.1",
       "is-all-utils": "^1.0.3",
       "merge-options-default": "^1.0.2"
    },
