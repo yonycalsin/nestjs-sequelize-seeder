@@ -6,15 +6,12 @@
 🌾 A simple extension library for nestjs sequelize to perform seeding.
 </p>
 <p align="center" style="max-width: 450px; margin: auto;">
-   <a href="https://twitter.com/yonicalsin" target="_blank">
-   <img src="https://img.shields.io/twitter/follow/yonicalsin.svg?style=social&label=Follow"></a>
-</p>
 
-## 🌐 Description
+## Description
 
 Under the hood, nestjs-sequelize-seeder makes use of the [nest framework](https://nestjs.com/), and you also need to install [nestjs](https://nestjs.com/), and [sequelize](https://docs.nestjs.com/techniques/database#sequelize-integration) !
 
-## 📦 Integration
+## Integration
 
 To start using it, we first install the required dependencies. In this chapter we will demonstrate the use of the seeder for nestjs.
 
@@ -25,7 +22,7 @@ You simply need to install the package !
 npm install --save nestjs-sequelize-seeder
 ```
 
-## ▶️ Getting started
+## Getting started
 
 Once the installation process is complete, we can import the **SeederModule** into the root **AppModule**
 
@@ -166,7 +163,7 @@ import { SeedUser } from 'src/seeds/user.seed';
 export class UserModule {}
 ```
 
-## 🎉 Associations, ForeignKeys
+## Associations, ForeignKeys
 
 You were probably wondering how I handle seeders with associations, well I'm anxious to tell you that it's like this
 
@@ -275,17 +272,3 @@ export class SeedCatBreedUse implements OnSeederInit {
          {
             cat_id: 1,
             breed_id: 1,
-         },
-         {
-            cat_id: 2,
-            breed_id: 1,
-         },
-         {
-            cat_id: 2,
-            breed_id: 2,
-         },
-      ];
-      return data;
-   }
-}
-```
