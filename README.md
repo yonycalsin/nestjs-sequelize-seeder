@@ -1,11 +1,7 @@
-<p align="center">
-  <a href="https://github.com/yonicalsin/nestjs-sequelize-seeder" target="blank"><img src="https://i.ibb.co/R3M1w4n/nestjs-svg-1.png" width="120" alt="Nestjs Sequelize Seeder Logo" /></a>
+<p>
+A simple extension library for nestjs sequelize to perform seeding.
 </p>
-
-<p align="center">
-🌾 A simple extension library for nestjs sequelize to perform seeding.
-</p>
-<p align="center" style="max-width: 450px; margin: auto;">
+<p>
 
 ## Description
 
@@ -272,3 +268,17 @@ export class SeedCatBreedUse implements OnSeederInit {
          {
             cat_id: 1,
             breed_id: 1,
+         },
+         {
+            cat_id: 2,
+            breed_id: 1,
+         },
+         {
+            cat_id: 2,
+            breed_id: 2,
+         },
+      ];
+      return data;
+   }
+}
+```
